@@ -1,6 +1,7 @@
 **Links para aplicações sobre R/Shiny**
 
-[Redes Neurais](https://deive-oliveira.shinyapps.io/NNet/)
-[Séries Temporais Tendência e Sazonalidade](https://deive-oliveira.shinyapps.io/Tendencia-Sazonalidade/)
+* [Redes Neurais](https://deive-oliveira.shinyapps.io/NNet/)
+
+* [Séries Temporais Tendência e Sazonalidade](https://deive-oliveira.shinyapps.io/Tendencia-Sazonalidade/)
 
 

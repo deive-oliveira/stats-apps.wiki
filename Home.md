@@ -10,5 +10,6 @@
 
 **Links para GEMs Tutor UNIFAL-MG**
 
+* [Tutor do(a) aluno(a)](https://gemini.google.com/gem/1iBCF8bNNn1Y6-ENClSAlDNzWUjHmLlKu?usp=drive_link)
 
-* [Tutor do(a) aluna](https://gemini.google.com/gem/1iBCF8bNNn1Y6-ENClSAlDNzWUjHmLlKu?usp=drive_link)
+* [Pasta de Materiais](https://drive.google.com/drive/folders/17Rrh18tPtTBor-k1zDR_N6wijur8wRFg?usp=sharing)

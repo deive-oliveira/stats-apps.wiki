@@ -10,4 +10,4 @@
 
 **Links para GEMs Tutor UNIFAL-MG**
 
-* Tutor do(a) akuna(https://gemini.google.com/gem/1iBCF8bNNn1Y6-ENClSAlDNzWUjHmLlKu?usp=drive_link)
+* Tutor do(a) aluna (https://gemini.google.com/gem/1iBCF8bNNn1Y6-ENClSAlDNzWUjHmLlKu?usp=drive_link)

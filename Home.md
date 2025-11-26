@@ -4,4 +4,6 @@
 
 * [Séries Temporais Tendência e Sazonalidade](https://deive-oliveira.shinyapps.io/Tendencia-Sazonalidade/)
 
+* [Cálculo de Probabilidades](https://deive-oliveira.shinyapps.io/Calculo-probabilidade/)
+
 

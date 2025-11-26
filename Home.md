@@ -6,4 +6,6 @@
 
 * [Cálculo de Probabilidades](https://deive-oliveira.shinyapps.io/Calculo-probabilidade/)
 
+* [Séries 3D](https://deive-oliveira.shinyapps.io/Series-3D/)
+
 

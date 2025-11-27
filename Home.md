@@ -1,3 +1,7 @@
+# Minicurso IA Generativa
+
+[Lista de Presença](https://forms.gle/8jFfEeaJWUJYnbhw6)
+
 **Links para aplicações sobre R/Shiny**
 
 * [Redes Neurais](https://deive-oliveira.shinyapps.io/NNet/)

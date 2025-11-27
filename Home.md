@@ -1,4 +1,4 @@
-# Minicurso IA Generativa
+# Minicurso IA Generativa (WET-2025)
 
 [Lista de Presença](https://forms.gle/8jFfEeaJWUJYnbhw6)
 
